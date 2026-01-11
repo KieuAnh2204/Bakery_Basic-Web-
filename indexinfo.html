@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title> Responsive Product Cards | With Quick Popip View</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="product">
+                <div class="product-card">
+                    <h2 class="name">Cupcake</h2>
+                    <span class="price">$200</span>
+                    <a class="popup-btn">More Information</a>
+                    <img src="./img/Cookies 'n' Creme Cupcakes.jpeg" class="product-img" alt="Cupcake image">
+                </div>
+                <div class="popup-view">
+                    <div class="popup-card">
+                        <a><i class="fas fa-times close-btn"></i></a>
+                        <div class="product-img">
+                            <img src="./img/Cookies 'n' Creme Cupcakes.jpeg" class="product-img" alt="Cupcake image">
+                       </div>
+                       <div class="info">
+                        <p>Information</p>
+                        <h2>Cupcake<br><span>Hello, My name is Ken and i'm 19 years old, i almost 20 years old on my next birthday</span></h2>
+                        <span class="price">$200</span>
+                        <a href="#" class="add-cart-btn">Add to Cart</a>
+                        <a href="#" class="add-favorite">Add to Favorite List</a>
+                       </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript">
+            var popupViews = document.querySelectorAll('.popup-view');
+            var popupBtns = document.querySelectorAll('.popup-btn');
+            var closeBtns = document.querySelectorAll('.close-btn');
+            // js for information button
+            var popup = function(popupClick) {
+                popupViews[popupClick].classList.add('active');
+            }
+            popupBtns.forEach((popupBtn,i) => {
+                popupBtn.addEventListener("click",() => {
+                    popup(i);
+                });
+            });
+            // js for close button
+            closeBtns.forEach((closeBtn) => {
+                closeBtn.addEventListener("click",() => {
+                    popupViews.forEach((popupView) => {
+                        popupView.classList.remove('active');
+                    });
+                });
+            });
+        </script>
+    </body>
+</html>

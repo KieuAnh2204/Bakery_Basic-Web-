@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta http-equiv="X-UA-Compatible" content="ie=edge">
+   <title>ᑎᐯᑕᗩ'ᔕ ᗷᗩᛕᗴᖇƳ</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+   <link rel="stylesheet" href="./assets/css/base.css">
+   <link rel="stylesheet" href="./assets/css/main.css">
+   <link rel="stylesheet" href="./assets/fonts/fontawesome-free-6.4.2-web/css/all.min.css">
+   <link rel="stylesheet" href="https://fonts.google.com/share?selection.family=Roboto:wght@300">
+
+</head>
+
+<body>
+   <header class="headercake">
+   <div class="grid">
+   <nav class="header__navbar">
+      <ul class="header__navbar-list">   
+         <li class="banh header__navbar-item header__navbar-item--has-qr header__navbar-item--seperate">
+            
+            
+            <!-- <div class="header__menu-cake">
+               <a href="./cake.html" class="menu-cake">Cake</a>
+            </div>   
+         </li>
+         <li class="banh header__navbar-item">
+            <div class="header__menu-cupcake">
+               <span class="header__navbar-title--no-pointer">
+                  <a href="./cupcake.html" class="menu-cupcake">Cupcake</a>
+              </span>
+            </div>  -->
+            <div class="header__logo">
+                        <img src="./assets/img/logobakery.png" alt="Logo" class="header__logo-img">
+                     </div>
+           
+         </li> 
+      </ul>
+      <ul class="header__navbar-list">
+         <li class="header__navbar-item">
+               <a href="" class="header__navbar-item-link">
+                  <i class="header__navbar-icon far fa-question-circle"></i>
+                  Trợ giúp
+               </a>
+         </li>
+         <!-- <li class="header__navbar-item header__navbar-item--strong header__navbar-item--seperate">Đăng ký</li>
+         <li class="header__navbar-item header__navbar-item--strong">Đăng nhập</li> -->
+         <li class="header__navbar-item header__navbar-user">
+            <img src="./assets/img/user.png" alt="" class="header__navbar-user-img">
+            <span class="header__navbar-user-name">
+              <a href="" class="tai-khoan">Phạm Châu</a>
+            </span>
+
+            <ul class="header__navbar-user-menu">
+               <li class="header__navbar-user-item">
+                  <a href="./dn.html">Đăng nhập</a>
+               </li>
+               <li class="header__navbar-user-item">
+                  <a href="./dk.html">Đăng ký</a>
+               </li>
+               <li class="header__navbar-user-item">
+                  <a href="">Cài đặt</a>
+               </li>
+            </ul>
+         </li>
+      </ul>
+  </nav>
+  <div class="header-with-search">
+   <!-- <div class="header__logo">
+      <img src="./assets/img/logobakery.png" alt="Logo" class="header__logo-img">
+   </div>
+
+   <div class="header__search">
+      <div class="header__search-input-wrap">
+         <input type="text" class="header__search-input" placeholder="Nhập tìm kiếm bánh ở đây">
+
+         
+         <div class="header__search-history">
+            <h3 class="header__search-history-heading">Lịch sử tìm kiếm</h3>
+            <ul class="header__search-history-list">
+               <li class="header__search-history-item">
+                  <a href="">Bánh macaron</a>
+               </li>
+               <li class="header__search-history-item">
+                  <a href="">Bánh cupcake</a>
+               </li>
+            </ul>   
+         </div>
+      </div>
+      <div class="header__search-select">
+         <span class="header__search-select-label">Phân loại</span>
+         <i class="header__search-select-icon fas fa-angle-down"></i>
+         
+         <ul class="header__search-option">
+            <li class="header__search-option-item header__search-option-item--active">
+               <span class="">Mới nhất</span>
+            </li>
+
+            <li class="header__search-option-item">
+               <span class="">Nổi bật</span>
+               <i class="fa-solid fa-check"></i>
+            </li>
+            <li class="header__search-option-item">
+               <span class="">Bán chạy</span>
+              
+            </li>
+         </ul>
+      </div>
+      <buttom class="header__search-btn">
+         <i class="header__search-btn-icon fa-solid fa-magnifying-glass fa-fade" style="color: #ffffff;""></i>
+         
+      </buttom>
+   </div>
+   
+   
+   <div class="header__cart">
+      <div class="header__cart-wrap">
+         <i class="header__cart-icon fas fa-cart-shopping"></i>
+         <span class="header__cart-notice">
+            <i class="fa-solid fa-0 fa-shake"></i>
+         </span> -->
+
+         <!-- no cart: header__cart-list--no-cart -->
+         <div class="header__cart-list--no-cart header__cart-list">
+            <img src="./assets/img/pink-no-cart.png" alt="" class="header__cart-no-cart-img">
+            <!-- <h4 class="header__cart-heading">Sản phẩm đã thêm</h4> -->
+            <ul class="header__cart-list-item">
+               <!--Cart item -->
+            <!-- <li class="header__cart-item">
+               <img src="https://image-us.eva.vn/upload/4-2020/images/2020-10-23/image5-1603440447-745-width601height620.png" alt="" class="header__cart-img">
+               <div class="header__cart-item-info">
+                  <div class="header__cart-item-head">
+                     <h5 class="header__cart-item-name">Bánh Macaron mini mix 5 vị</h5>
+                     <div class="header__cart-item-price-wrap">
+                        <span class="header__cart-item-price">340.000đ</span>
+                        <span class="header__cart-item-multiply">x</span>
+                        <span class="header__cart-item-qnt">1</span>
+                     </div>
+                  </div>
+                  <div class="header__cart-item-body">
+                     <span class="header__cart-item-description">
+                        Phân loại: Set 100 cái
+                     </span>
+                     <span class="header__cart-item-remove">Xóa</span>
+                  </div>
+               </div>
+            </li> -->
+            <!-- <li class="header__cart-item">
+               <img src="https://image-us.eva.vn/upload/4-2020/images/2020-10-23/image5-1603440447-745-width601height620.png" alt="" class="header__cart-img">
+               <div class="header__cart-item-info">
+                  <div class="header__cart-item-head">
+                     <h5 class="header__cart-item-name">Bánh Macaron mini mix 5 vị</h5>
+                     <div class="header__cart-item-price-wrap">
+                        <span class="header__cart-item-price">340.000đ</span>
+                        <span class="header__cart-item-multiply">x</span>
+                        <span class="header__cart-item-qnt">1</span>
+                     </div>
+                  </div>
+                  <div class="header__cart-item-body">
+                     <span class="header__cart-item-description">
+                        Phân loại: Set 100 cái
+                     </span>
+                     <span class="header__cart-item-remove">Xóa</span>
+                  </div>
+               </div>
+            </li> -->
+            <!-- <li class="header__cart-item">
+               <img src="https://image-us.eva.vn/upload/4-2020/images/2020-10-23/image5-1603440447-745-width601height620.png" alt="" class="header__cart-img">
+               <div class="header__cart-item-info">
+                  <div class="header__cart-item-head">
+                     <h5 class="header__cart-item-name">Bánh Macaron mini mix 5 vị</h5>
+                     <div class="header__cart-item-price-wrap">
+                        <span class="header__cart-item-price">340.000đ</span>
+                        <span class="header__cart-item-multiply">x</span>
+                        <span class="header__cart-item-qnt">1</span>
+                     </div>
+                  </div>
+                  <div class="header__cart-item-body">
+                     <span class="header__cart-item-description">
+                        Phân loại: Set 100 cái
+                     </span>
+                     <span class="header__cart-item-remove">Xóa</span>
+                  </div>
+               </div>
+            </li> -->
+            </ul>
+
+            <!-- <a href="#" class="header__cart-view-cart btn btn--primary">Xem giỏ hàng</a> -->
+      </div>
+</header>  
+ 
+</div>
+
+
+            <div class="grid-conn">
+               <div class="oder">
+                  <h3 class="ttdh1 ttdh">ĐƠN HÀNG</h3>
+                  
+               </div>            
+                  
+               <div class="chia-don">
+                  <div class="warning">
+                  <div class="">
+                     <i class="fa-solid fa-triangle-exclamation fa-shake" style="color: #ff2e1f; font-size: 2rem;"></i><span class="warn-h4">Lưu ý</span>
+                     <div class="warn">
+                        <ul>
+                           <li class="li-warn">Nếu sản phẩm nhận được không đúng với mô tả, thiếu hàng hoặc bị hỏng, vui lòng liên hệ với số hotline: 02030506 để được giải quyết.</li>
+                        </ul>   
+                     </div>
+                     <div class="baoquan">
+                        <i class="fa-solid fa-circle-info fa-fade" style="font-size: 2rem;"></i><span class="bq-h4">Chi tiết đơn hàng</span>
+                        <div class="cach-bq">
+                           <!-- <ul>
+                              <li class="bq-li">Bảo quản trong điều kiện thường: 1-2h.</li>
+                              <li class="bq-li">Bảo quản bằng tủ lạnh: Tối đa 3 ngày.</li>
+                              <li class="bq-li">Bánh để quá lâu sẽ có mùi khó chịu, màu phai dần xuất hiện đốm trắng, vui lòng không ăn để tránh ảnh hưởng đến sức khỏe.</li>
+                           </ul> -->
+                        </div>
+                     </div>
+                     
+                     <div class="horizontal-linee">
+                    
+                     <div class="ttskdh">
+                        <div class="ttsk-dh-trai">
+                           <!-- 
+                           <div class="dc-skdh">
+                              <h3 class="">Address:</h3>
+                           </div>
+                           <div class="sdt-skdh">
+                              <h3 class="">Phone:</h3>
+                           </div>
+                           <div class="nd-skdh">
+                              <h3 class="">Thời gian đặt hàng:</h3>
+                           </div>
+                           <div class="ng-skdh">
+                              <h3 class="">Thời gian giao hàng:</h3>
+                              <span class="">(Ước tính)</span>
+                           </div> -->
+                           <div class="dvvc-skdh">
+                              <i class="fa-solid fa-truck"></i><span class="dvvc-skdh-chu">Thông tin vận chuyển:</span>
+                              <div class="tron-dh">
+                                 <i class="fa-solid fa-circle" style="color: #ffb8c2; font-size: 0.7rem;"></i>
+                                 <span class="">Đơn hàng đang được xử lý</span>
+                                 <div class="doc">
+                                    <span class="tgian-dh">Dự kiến: 10-11-2023</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="ten-skdh">
+                              <i class="fa-solid fa-location-dot" style="font-size: 1.3rem;"></i><span class="ten-skdh-chu">Thông tin nhận hàng:</span>
+                           </div>
+                           
+                           <div class="pttt-skdh">
+                              <i class="fa-brands fa-gratipay" style="font-size: 1.3rem;"></i>
+                              <span class="pttt-skdh-chu">Phương thức thanh toán:</span>
+                              <div class="tron-dh">
+                                 <i class="fa-solid fa-circle" style="color: #ffb8c2; font-size: 0.7rem;"></i>
+                                 <span class="">STK của bạn: 0567301252</span>
+                                 <div class="doc">
+                                    <span class="tgian-dh">Ngân hàng: MB Bank</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <!-- <div class="stk-skdh">
+                              <h3 class="">STK của bạn:</h3>
+                           </div>
+                           <div class="nh-skdh">
+                              <h3 class="">Ngân hàng:</h3>
+                           </div> -->
+                           <div class="ma-skdh">
+                              <i class="fa-regular fa-rectangle-list"></i><span class="ma-skdh-chu">Mã đơn hàng:</span>
+                              <div class="tron-dh">
+                                 <i class="fa-solid fa-circle" style="color: #ffb8c2; font-size: 0.7rem;"></i>
+                                 <span class="">Thời gian đặt hàng: 4-11-2023</span>
+                                 <div class="doc">
+                                    <span class="tgian-dh">Thời gian thanh toán: 4-11-2023</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tien-skdh">
+                              <i class="fa-solid fa-money-check-dollar"></i><span class="tien-skdh-chu">Thành tiền:</span>
+                           </div>
+                        </div>
+                        <div class="ttsk-dh-phai">
+                           
+                           <!-- <div class="nd-skdh1">
+                              <span class="">20:00 | 3/11/2023</span>
+                           </div>
+                           <div class="ng-skdh1">
+                              <span class="">8/11/2023</span>
+                           </div> -->
+                           <div class="dvvc-skdh1">
+                              <span class="">Nhanh</span>
+                           </div>
+                           <div class="tsd-skdh1">
+                           <div class="ten-skdh1">
+                              <span class="">Phạm Nguyễn Minh Châu</span>
+                           </div>
+                           <div class="sdt-skdh1">
+                              <span class="">(+84) 567301252</span>
+                           </div>
+                           <div class="dc-skdh1">
+                              <div class="">
+                                 <span class="">4/32 Trần Khắc Chân,</span>
+                              </div>
+                              <div class="">
+                                 <span class="">P.Tân Định,</span>
+                                 <span class="">Q.1,</span>
+                                 <span class="">TP.HCM</span>
+                              </div>
+                           </div>
+                        </div>
+                           <div class="pttt-skdh1">
+                              <!-- <span class="">Thanh toán khi nhận hàng</span> -->
+                              <span class="">Thanh toán bằng ngân hàng</span>
+                           </div>
+                           <!-- <div class="stk-skdh1">
+                              <span class="">0567301252</span>
+                           </div>
+                           <div class="nh-skdh1">
+                              <span class="">MB Bank</span>
+                           </div> -->
+                           <div class="ma-skdh1">
+                              <span class="">231101G1EYCRWP</span>
+                           </div>
+                           <div class="tien-skdh1">
+                              <span class="">570.000đ</span>
+                           </div> 
+                        </div>
+                     </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="chia grid__row app__content">
+                     <div class="grid__column-2"> </div>
+                     <div class="grid__column-10">
+                        <div class="home-filter"></div>
+                        <div class="home-productsp">
+                           <div class="grid__rowsp">
+                              <div class="warning">
+                                 <div class="">
+                                    <!-- <i class="fa-solid fa-triangle-exclamation fa-shake" style="color: #ff2e1f; font-size: 2rem;"></i><span class="warn-h4">Lưu ý</span>
+                                    <div class="warn">
+                                       <ul>
+                                          <li class="li-warn">Nếu sản phẩm nhận được không đúng với mô tả, thiếu hàng hoặc bị hỏng, vui lòng liên hệ với số hotline: 02030506 để được giải quyết.</li>
+                                       </ul>   
+                                    </div> -->
+                                    <div class="baoquan">
+                                       <i class="fa-solid fa-question fa-fade" style="color: #005eff; font-size: 2rem;"></i><span class="bq-h4">Bảo quản bánh</span>
+                                       <div class="cach-bq">
+                                          <ul>
+                                             <li class="bq-li">Bảo quản trong điều kiện thường: 1-2h.</li>
+                                             <li class="bq-li">Bảo quản bằng tủ lạnh: Tối đa 3 ngày.</li>
+                                             <li class="bq-li">Bánh để quá lâu sẽ có mùi khó chịu, màu phai dần xuất hiện đốm trắng, vui lòng không ăn để tránh ảnh hưởng đến sức khỏe.</li>
+                                          </ul>
+                                       </div>
+                                    </div>
+                              <!-- Product item -->
+                              <div class="grid__column-2-4">
+                                <div class="tren">
+                                   <div class="tren-gio">
+                                      <h3 class="giohang">GIỎ HÀNG <i class="fa-solid fa-cart-shopping fa-beat-fade"></i></h3>
+                                      
+                                   </div>
+                                   <div class="tren-mua">
+                                      <span class="tieptucmua">
+                                         <a href="./mhx1.html" class="tv"><i class="fa-solid fa-arrow-right fa-bounce"></i></a></span>
+                                   </div>
+                                </div>
+                                <div class="home-product-itemsp">
+                                   <div class="home-product-item__imgsp">
+                                      <img style="width:30px; height: 50px" src="./assets/img/cake1.jpg" alt="" class="">
+                                   </div>
+                                   <!-- <div class="vertical-line"></div> -->
+                                   <div class="home-product-item__sp"> 
+                                      <div class="tt-namesp">
+                                         <h4 class="home-product-item__namesp">Multi-layer Chocolate Cake</h4>
+                                         <div class="thuoctinh">
+                                            <div class="khungtt">
+                                               <span class="tt-sp">Best Seller</span>
+                                            </div>
+                                         </div>
+                                      </div> 
+                                      <div class="sl-gia">
+                                         <div class="slsp">
+                                            <span class="xoa-sp">Xóa</span>
+                                            <div class="">
+                                               <span class="soluong">Số lượng</span>
+                                               <input type="number" value="1" min="1" max="99" class="sl">
+                                            </div>
+                                         </div>
+                                         <div class="home-product-item__pricesp">
+                                            <span class="home-product-item__price-oldsp">300.000đ</span>
+                                            <span class="home-product-item__price-currentsp">270.000đ</span>
+                                         </div>
+                                      </div>
+                                      <!-- <div class="home-product-item__actionsp"> -->
+                                         <!-- <span class="home-product-item__like home-product-item__like--liked">
+                                            <i class="home-product-item__like-icon-empty fa-regular fa-heart"></i>
+                                            <i class="home-product-item__like-icon-fill fa-solid fa-heart"></i>
+                                         </span>
+                                         <div class="home-product-item__ratingsp">
+                                            <i class="home-product-item__star--gold fa-solid fa-star"></i>
+                                            <i class="home-product-item__star--gold fa-solid fa-star"></i>
+                                            <i class="home-product-item__star--gold fa-solid fa-star"></i>
+                                            <i class="home-product-item__star--gold fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                         </div> -->
+                                         <!-- <span class="home-product-item__soldsp">19 Sold</span> -->
+                                      <!-- </div> -->
+                                   </div> 
+                                   <!-- <div class="home-product-item__favourite">
+                                      <i class="fa-solid fa-check"></i>
+                                      <span>Best Seller</span>
+                                   </div>
+                                   <div class="home-product-item__sale-off">
+                                      <span class="home-product-item__sale-off-percent">-10%</span>
+                                      <span class="home-product-item__sale-off-label">save-off</span>
+                                   </div> -->
+                                </div>
+                             </div>
+    
+                                <div class="grid__column-2-4">
+                                  <div class="home-product-itemsp">
+                                     <div class="home-product-item__imgsp">
+                                        <img style="width:30px; height: 50px" src="./assets/img/cake2.jpg" alt="" class="">
+                                     </div>
+                                     <!-- <div class="vertical-line"></div> -->
+                                     <div class="home-product-item__sp"> 
+                                        <div class="tt-namesp">
+                                           <h4 class="home-product-item__namesp">Pure Blueberry Cream Cake</h4>
+                                           <div class="thuoctinh">
+                                              <div class="khungtt">
+                                                 <span class="tt-sp">Best Seller</span>
+                                              </div>
+                                           </div>
+                                        </div> 
+                                        <div class="sl-gia">
+                                           <div class="slsp">
+                                              <span class="xoa-sp">Xóa</span>
+                                              <div class="">
+                                                 <span class="soluong">Số lượng</span>
+                                                 <input type="number" value="1" min="1" max="99" class="sl">
+                                              </div>
+                                           </div>
+                                           <div class="home-product-item__pricesp">
+                                              <span class="home-product-item__price-oldsp">315.000đ</span>
+                                              <span class="home-product-item__price-currentsp">300.000đ</span>
+                                           </div>
+                                        </div>
+                                        
+                                     </div> 
+                                     
+                                  </div>
+                               </div>
+                                      
+                              
+                           </div>
+                              </div>
+                           </div>
+                     </div> 
+               </div> 
+               <div class="dat">
+                  <span class="dat-hang">
+                     <a href="./buy.html" class="tc">TRANG CHỦ</a></span>
+               </div>
+                      <div class="ha">
+                      <!-- <div class="ttkh">
+                              <div class="ten">
+                                 <div class="ten-kh">
+                                    <div><h4 class="nhapten-kh"> Name:</h4> </h4></div>
+                                    <div><input type="text" class="nhaphoten-kh" placeholder="Nhập Họ Tên"></div>
+                                 </div>
+                              </div>
+                              <div class="diachi">
+                                 <div class="diachi-kh">
+                                    <div><h4 class="nhapdc-kh">Address:</h4></div>
+                                    <div class="nhapdc">
+                                       <div><input type="text" class="nhapdiachi-kh" placeholder="Địa chỉ"></div>
+                                       <div>
+                                          <input type="text" class="nhapdiachi-kh" placeholder="Tỉnh/Thành phố">
+                                          <<i class="gift fa-solid fa-gift"></i> 
+                                       </div>
+                                       <div>
+                                          <input type="text" class="nhapdiachiq-kh" placeholder="Quận">
+                                          <input type="text" class="nhapdiachip-kh" placeholder="Phường">
+                                       </div>
+                                    </div> 
+                                 </div>
+                              </div><div class="ten">
+                                 <div class="ten-kh">
+                                    <div><h4 class="nhapten-kh"> Phone:</h4></div>
+                                    <div><input type="text" class="nhaphoten-kh" placeholder="Nhập SĐT"></div>
+                                 </div>
+                              </div>
+                      </div> 
+                      <div class="ha-css">
+                      <div class="ha-cs"><i class="fa-solid fa-tree fa-fade"></i></div>
+                      <div class="ha-cs1"><i class="fa-solid fa-candy-cane fa-bounce"></i></div>
+                     </div> -->
+                     </div>
+                      
+                     
+                     <!-- <div class="horizontal-line"></div> -->
+                     <div class="horizontal-line-doc"></div>
+                  <!--<div class="vanchuyen">
+                     <div class="dvvc">
+                        <span class="dv">Đơn vị vận chuyển:</span>
+                     </div>
+                     <div class="vc">
+                        <span class="chon-vc">Chọn đơn vị vận chuyển</span>
+                        <i class="chonvc fa-solid fa-chevron-down"></i>
+                        <ul class="vc-list">
+                           <li class="vc-nh">
+                              Nhanh
+                           </li>
+                           <li class="vc-tk">
+                              Giao hàng Tiết kiệm
+                           </li>
+                        </ul>
+                     </li>
+                     </div>
+                  </div>
+                   <div class="vanchuyen">
+                     <div class="dvvc">
+                        <span class="dv">Nhập mã giảm giá:</span>
+                     </div>
+                     <div class="vc">
+                        <input class="chon-ma" placeholder="Voucher"></input>   
+                     </div>
+                  </div>
+                  <div class="thanhtoan">
+                     <div class="chonpttt">
+                        <div class="chon-pt">
+                           <span class="dv">Phương thức thanh toán:</span>
+                        </div>
+                        <div class="chon-pt1">
+                           <span class="chon-pttt">(Vui lòng chọn 1 phương thức)</span>
+                        </div>
+                     </div>
+                     
+                     <div class="pttt">
+                        <div class="tt">
+                           <div class="tienmat">
+                              <input type="checkbox" class="checkbox">
+                              <span class="">Thanh toán bằng tiền mặt</span>
+                           </div>
+                           <div class="tienmat">
+                              <input type="checkbox" class="checkbox">
+                              <span class="">Thanh toán ngân hàng</span>
+                              <div class="ttnh">
+                                 <div class="stk">
+                                    <span class="">STK của bạn:</span>
+                                    <input type="text" class="nhap-stk" placeholder="STK của bạn">
+                                 </div>
+                                 <div class="stk">
+                                    <span class="">Ngân hàng:</span>
+                                    <input type="text" class="nhap-nh" placeholder="Ngân hàng của bạn">
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div> -->
+                     
+                  </div>
+                  <!-- <div class="horizontal-line"></div> -->
+                  <!-- <div class="tks-tt">
+                     <div class="tongtien">
+                        <div class="ship">
+                           <div class="tienship">
+                              <h5 class="">Phí vận chuyển: </h5>
+                           </div>
+                           <div class="giaship">
+                              25.000đ
+                           </div>
+                        </div>
+
+                        <div class="tientam">
+                           <div class="tien-tra">
+                              <h5 class="">Tiền giảm giá: </h5>
+                           </div>
+                           <div class="giatientra">
+                           0đ
+                           </div>
+                        </div>
+                        
+                        <div class="tientam">
+                           <div class="tien-tra">
+                              <h5 class="">Tổng tiền (Tạm tính): </h5>
+                           </div>
+                           <div class="giatientra">
+                              270.000đ
+                           </div>
+                        </div>
+                        <div class="horizontal-line1"></div>
+                        <div class="tongtien-tra">
+                           <div class="tong-tien-tra">
+                              <h4 class="">THÀNH TIỀN: </h4>
+                           </div>
+                           <div class="gia-tientra">
+                              295.000đ
+                           </div>
+                        </div>
+                     </div>
+                  </div>    -->
+                   
+               </div>
+               
+            
+            <footer class="footer">
+               <div class="footer1">
+               <div class="footerr">
+               <div class="gridd">
+                  <div class="gridd-shop">
+                     <h3 class="gridd-s-heading">ᑎᐯᑕᗩ'ᔕ ᗷᗩᛕᗴᖇƳ</h3>
+                        <ul class="gridd-s-list">
+                           <li class="gridd-s-list-fb">
+                              <a href="" class="gridd-s-list">
+                                 <i class="gridd-fb fa-brands fa-facebook"> Facbook</i>
+                              </a>
+                           </li>
+                           <li class="gridd-s-list-ig">
+                              <a href="" class="gridd-s-list">
+                                 <i class="gridd-ig fa-brands fa-instagram"> Insatagram</i>
+                              </a>
+                           </li>
+                           <li class="gridd-s-list-dc">
+                              Address: 6 Nguyễn Trãi P.3 Q.5 
+                           </li>
+                           <li class="gridd-s-list-em1">
+                              Email: <a href="" class="gridd-s-list-em">nvca@gmail.com</a>
+                           </li>
+                        </ul>
+                  </div>
+                  <div class="gridd-cs">
+                     <h3 class="gridd-cs-heading">Chính sách</h3>
+                        <ul class="gridd-cs-list">
+                           <li class="gridd-cs-list-bm"><a href=""class="gridd-cs-list">Chính sách bảo mật</a></li>
+                           <li class="gridd-cs-list-dh"><a href=""class="gridd-cs-list">Chính sách đơn hàng</a></li>
+                           <li class="gridd-cs-list-c"><a href=""class="gridd-cs-list">Chính sách chung</a></li>
+                        </ul>
+                  </div>
+                  <div class="gridd-cskh">
+                     <h3 class="gridd-cskh-heading">Chăm sóc khách hàng</h3>
+                     <ul class="gridd-cskh-list">
+                        <li class="gridd-cskh-list-hl"><a href=""class="gridd-cskh-list">Hotline: 02030506</a></li>
+                        <li class="gridd-cskh-list">Email:<a href=""class="gridd-cskh-list-em gridd-cskh-list"> nvca@gmail.com</a></li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+         </div> 
+            </footer> 
+   
+</body>
+
+</footer>
